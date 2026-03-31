@@ -1,0 +1,7 @@
+torch>=2.2.0
+lerobot
+transformers
+accelerate
+numpy
+opencv-python
+pyyaml

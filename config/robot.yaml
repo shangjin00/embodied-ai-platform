@@ -1,0 +1,7 @@
+robot_type: power_inspection
+joints: 16
+sensor_freq: 30
+control_freq: 50
+safety:
+  max_speed: 0.8
+  collision_threshold: 0.2
